@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parkir.in | Cek slot dan tarif parkir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="../../app.js"></script>
+</head>
+<body class="flex min-h-screen flex-col bg-krem font-sans text-teks">
+  <header class="bg-white">
+    <div class="mx-auto flex min-h-[72px] w-[calc(100%-2rem)] max-w-6xl flex-wrap items-center justify-between">
+      <a href="index.html" class="text-xl font-bold"><span class="mr-1.5 inline-block w-9 rounded-lg bg-biru text-center leading-9 text-white">P</span> parkir.in</a>
+      <button id="tombol-menu" class="rounded-lg border border-muda px-3 py-2 md:hidden">Menu</button>
+      <nav id="menu" class="hidden w-full flex-col items-start gap-3 py-3 text-sm text-abu md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:py-0">
+        <a href="index.html" class="font-bold text-biru">Beranda</a>
+        <a href="ketersediaan.html" class="">Ketersediaan</a>
+        <a href="cek-tarif.html" class="">Cek tarif</a>
+        <a href="pengaduan.html" class="">Pengaduan</a>
+        <a href="login.html" class="">Masuk akun</a>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 mx-auto w-[calc(100%-2rem)] max-w-6xl">
+    <section class="mt-7 grid items-center gap-9 rounded-2xl bg-navy p-6 text-white md:p-9 lg:grid-cols-2">
+      <div>
+        <div id="slide"><h1 class="text-4xl font-bold leading-tight lg:text-6xl"></h1><p class="my-4 text-muda"></p></div>
+        <div class="flex flex-wrap items-center gap-3 text-sm">
+          <a href="cek-tarif.html" class="rounded-lg bg-kuning px-4 py-3.5 font-medium text-teks">Cek estimasi tarif</a>
+          <button id="sebelum" class="h-10 w-8 rounded-lg bg-krem text-biru">‹</button>
+          <span id="nomor"></span>
+          <button id="sesudah" class="h-10 w-8 rounded-lg bg-krem text-biru">›</button>
+        </div>
+      </div>
+      <figure class="rounded-xl bg-[#19293e] p-5">
+        <figcaption class="text-sm font-bold">AREA PARKIR A</figcaption>
+        <div id="denah" class="my-3.5 grid grid-cols-7 gap-2 rounded-lg bg-[#101d2e] p-3"></div>
+        <b id="sisa" class="text-sm text-kuning"></b>
+      </figure>
+    </section>
+    <section>
+      <h2 class="mb-5 mt-7 text-3xl font-bold">Cara parkir</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <div class="rounded-xl bg-white p-5"><span class="mb-2 inline-block rounded-md bg-[#efece2] px-2 py-1 text-xs font-bold">01</span><h3 class="mb-2 text-lg font-bold">Ambil tiket</h3><p class="text-sm leading-6 text-abu">Ambil tiket atau tap kartu member di pintu masuk.</p></div>
+        <div class="rounded-xl bg-white p-5"><span class="mb-2 inline-block rounded-md bg-[#efece2] px-2 py-1 text-xs font-bold">02</span><h3 class="mb-2 text-lg font-bold">Parkir kendaraan</h3><p class="text-sm leading-6 text-abu">Ikuti petunjuk menuju slot yang tersedia.</p></div>
+        <div class="rounded-xl bg-white p-5"><span class="mb-2 inline-block rounded-md bg-[#efece2] px-2 py-1 text-xs font-bold">03</span><h3 class="mb-2 text-lg font-bold">Bayar dan keluar</h3><p class="text-sm leading-6 text-abu">Selesaikan pembayaran di pintu keluar.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2 class="mb-5 mt-7 text-3xl font-bold">Keunggulan parkir.in</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Info slot jelas</h3><p class="text-sm leading-6 text-abu">Lihat ketersediaan parkir sebelum masuk area.</p></div>
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Tarif transparan</h3><p class="text-sm leading-6 text-abu">Hitung perkiraan biaya sesuai jenis kendaraan.</p></div>
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Banyak cara bayar</h3><p class="text-sm leading-6 text-abu">Tunai, QRIS, atau uang elektronik.</p></div>
+      </div>
+    </section>
+    <video class="mx-auto mt-6 aspect-video w-full max-w-3xl rounded-xl bg-navy" controls preload="metadata"><source src="media/promo.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+    <section id="kontak">
+      <h2 class="mb-5 mt-7 text-3xl font-bold">Kontak</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Email</h3><p class="text-sm leading-6 text-abu">halo@parkir.example</p></div>
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Telepon</h3><p class="text-sm leading-6 text-abu">(021) 0000-0000</p></div>
+        <div class="rounded-xl bg-white p-5"><h3 class="mb-2 text-lg font-bold">Jam layanan</h3><p class="text-sm leading-6 text-abu">Setiap hari, 06.00–22.00</p></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="mt-10 bg-white">
+    <div class="mx-auto flex min-h-[70px] w-[calc(100%-2rem)] max-w-6xl flex-wrap items-center justify-between gap-2"><strong>parkir.in</strong><small>Sistem Informasi Manajemen Parkir Kendaraan</small></div>
+  </footer>
+  <script src="../js_customer/index.js"></script>
+</body>
+</html>
