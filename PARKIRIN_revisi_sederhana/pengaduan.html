@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pengaduan | PARKIRIN</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              blue: { 50: "#ffffff", 100: "#f3f0eb", 700: "#2a4c9e", 900: "#1c3470" },
+              amber: { 500: "#f6bb02", 100: "#fdf0c2", 600: "#8a6900" },
+              gray: {
+                100: "#ffffff",
+                200: "#e5e7eb",
+                300: "#9ca3af",
+                500: "#6b7280",
+                900: "#1f1f24",
+              },
+            },
+            fontFamily: { sans: ["Poppins", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-100 text-gray-900 font-sans">
+    <header class="bg-[#dad2c8] border-b border-gray-300">
+      <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+        <a href="index.html" class="text-xl font-bold text-blue-900">PARKIRIN</a>
+        <button
+          class="sm:hidden border rounded-lg px-3 py-1"
+          onclick="document.querySelector('nav').classList.toggle('hidden')"
+        >
+          Menu
+        </button>
+        <nav
+          class="hidden sm:flex w-full sm:w-auto flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-sm"
+        >
+          <a href="index.html" class="">Beranda</a
+          ><a href="ketersediaan.html" class="">Ketersediaan</a
+          ><a href="tarif.html" class="">Tarif</a
+          ><a href="pengaduan.html" class="text-blue-700 font-semibold">Pengaduan</a
+          ><a
+            href="login.html"
+            class="rounded-md bg-[#f3f0eb] border border-gray-300 px-4 py-2 text-center"
+            >Login Petugas</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="max-w-6xl mx-auto px-4 py-10">
+        <h1 class="text-3xl font-semibold">Form Pengaduan</h1>
+        <p class="text-gray-500 mb-6">
+          Sampaikan keluhan atau masalah parkir. Kami tindak lanjuti secepatnya.
+        </p>
+        <div class="grid gap-6 md:grid-cols-3">
+          <form id="f" class="bg-[#dad2c8] border border-gray-300 rounded-xl p-6 md:col-span-2">
+            <label
+              >Nama Lengkap<input id="nama"
+                required
+                class="w-full border border-gray-300 rounded-lg p-3 mb-4 mt-1"
+                placeholder="Nama kamu" /></label
+            ><label
+              >No. HP / Email<input id="kontak"
+                required
+                class="w-full border border-gray-300 rounded-lg p-3 mb-4 mt-1"
+                placeholder="08xxxxxxxxxx" /></label
+            ><label
+              >Plat Nomor Kendaraan<input id="plat"
+                class="w-full border border-gray-300 rounded-lg p-3 mb-4 mt-1"
+                placeholder="B 1234 XYZ"
+            /></label>
+            <label
+              >Kategori Pengaduan<select id="kategori"
+                required
+                class="w-full border border-gray-300 rounded-lg p-3 mb-4 mt-1"
+              >
+                <option value="">Pilih kategori</option>
+                <option>Tarif</option>
+                <option>Fasilitas</option>
+                <option>Pelayanan</option>
+                <option>Lainnya</option>
+              </select></label
+            ><label
+              >Isi Pengaduan<textarea id="isi"
+                required
+                rows="4"
+                class="w-full border border-gray-300 rounded-lg p-3 mb-4 mt-1"
+                placeholder="Tulis pengaduan di sini..."
+              ></textarea>
+            </label>
+            <button class="rounded-lg bg-blue-700 text-white px-5 py-3">Kirim Pengaduan</button>
+            <p id="ok" class="text-green-600 mt-3" aria-live="polite"></p>
+          </form>
+          <aside class="bg-[#dad2c8] border border-gray-300 rounded-xl p-6 h-fit text-sm space-y-2">
+            <b>Sebelum mengirim</b>
+            <p>• Isi data dengan benar</p>
+            <p>• Sebutkan waktu dan lokasi kejadian</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-gray-200 text-sm">
+      <div class="max-w-6xl mx-auto px-4 py-8 grid gap-4 md:grid-cols-3">
+        <div>
+          <b class="text-lg">PARKIRIN</b>
+          <p>Sistem informasi manajemen parkir kendaraan</p>
+        </div>
+        <div>
+          <b>Menu</b>
+          <p>Beranda · Ketersediaan · Tarif · Pengaduan</p>
+        </div>
+        <div>
+          <b>Kontak</b>
+          <p>parkirin@assal.id · 021-0000-0000</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js"></script>
+<script src="js/pengaduan.js"></script>
+</body>
+</html>
