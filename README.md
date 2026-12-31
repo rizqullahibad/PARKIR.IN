@@ -15,7 +15,7 @@ Sistem Informasi Manajemen Parkir Kendaraan, tugas Kelompok 18.
 - Dashboard: slot, pendapatan, denah berkode A-01 sampai A-14, dan pengaduan
 - Transaksi kendaraan masuk dan keluar
 - Riwayat parkir dengan pencarian
-- Data member (diskon 50%), petugas, dan tarif
+- Data kendaraan, petugas, dan tarif
 
 ## Teknologi
 
@@ -38,14 +38,27 @@ Perlu internet untuk memuat Tailwind CSS dan font.
 ## Struktur Folder
 
 ```
-├── index.html          halaman awal (menuju customer)
-├── app.js              warna, data, dan fungsi bersama
-├── customer/
-│   ├── html_customer/
-│   └── js_customer/
-└── admin/
-    ├── html_admin/
-    └── js_admin/
+├── index.html
+├── ketersediaan.html
+├── tarif.html
+├── pengaduan.html
+├── login.html
+├── admin.html
+├── admin.js
+├── css/
+│ ├── style.css
+│ └── admin.css
+├── img/
+│ ├── area.jpg
+│ ├── banner1.jpg – banner3.jpg
+│ ├── harian.jpg
+│ ├── mobil.jpg
+│ ├── motor.jpg
+│ └── peta.jpg
+└── media/
+├── promo.mp4
+└── promo.webm
+
 ```
 
 ## Pembagian Tugas
